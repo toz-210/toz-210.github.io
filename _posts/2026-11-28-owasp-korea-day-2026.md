@@ -3,7 +3,6 @@ title: "OWASP Korea Day 2026 참석 후기"
 date: 2026-12-04 17:00:00 +0900
 categories: [논문/컨퍼런스]
 tags: [owasp, conference, 후기]
-media_subpath: /assets/img/posts/owasp-2026
 image:
   path: /assets/img/posts/owasp-2026/owasp_2026.jpg
   alt: OWASP Korea Day 2026
@@ -18,7 +17,7 @@ image:
 
 ### 2. 여기서만 얻을 수 잇는 특별한 가챠
 
-![특별한 가챠+exploit모의고사](owasp_2026.jpg)
+![특별한 가챠+exploit모의고사](/assets/img/posts/owasp-2026/owasp_2026.jpg)
 _XSS,buffer overflow, change directory등등_
 
 
