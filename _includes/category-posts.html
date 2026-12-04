@@ -14,6 +14,12 @@
 {%- assign col = '12' -%}
 {%- if post.image -%}
 {%- assign src = post.image.path | default: post.image -%}
+{%- assign first = src | slice: 0 -%}
+{%- if post.media_subpath and first != '/' -%}
+{%- unless src contains '://' -%}
+{%- assign src = post.media_subpath | append: '/' | append: src | replace: '//', '/' -%}
+{%- endunless -%}
+{%- endif -%}
 <div class="col-md-5"><img src="{{ src | relative_url }}" alt="{{ post.image.alt | default: post.title | xml_escape }}"></div>
 {%- assign col = '7' -%}
 {%- endif -%}
