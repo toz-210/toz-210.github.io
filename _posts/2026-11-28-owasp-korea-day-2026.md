@@ -5,7 +5,7 @@ categories: [논문/컨퍼런스]
 tags: [owasp, conference, 후기]
 media_subpath: /assets/img/posts/owasp-2026
 image:
-  path: owasp_2026.jpg
+  path: /assets/img/posts/owasp-2026/owasp_2026.jpg
   alt: OWASP Korea Day 2026
 ---
 
